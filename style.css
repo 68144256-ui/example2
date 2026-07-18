@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+}
+
+.heade {
+    background-color: beige;
+    min-height: 30px;
+}
+
+.hero {
+    min-height: 500px;
+    background-color: brown;
+}
+
+.menu {
+    list-style: none;
+}
+
